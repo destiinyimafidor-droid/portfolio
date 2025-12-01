@@ -4,7 +4,7 @@ function Infoma() {
     return(
     <>
     <div className='text-center space-y-4 mt-30' >
-        <p className='text-gray-300 mb-1'>📍 Maraba, Abuja</p>
+        <p className='text-gray-300 mb-1'>📍 Maraba, AAAbuja</p>
 
         <h1 className="text-white text-6xl font-bold">I'M DESTINY IMAFIDOR</h1>
         <p className='text-white text-6xl font-bold'>web developer</p>
